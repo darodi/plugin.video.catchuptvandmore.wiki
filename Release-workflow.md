@@ -15,7 +15,7 @@
     * Add a video item to the add-on favorites
     * Add a Live TV item to the add-on favorites
     * Check that all favorites items are working
-        * Check that TV guide informations have been deleted from the Live TV item
+        * Check that TV guide information has been deleted from the Live TV item
     * Move up and down a favorite item
     * Delete a favorites item
     * Rename a favorites item
